@@ -8,19 +8,20 @@ A ideia não é ter um portfólio "pronto e polido" desde o início, mas sim um 
 
 ```
 data-estudo/
-├── 01-fundamentos/       # Lógica, conceitos básicos de dados, planejamento de estudos
-├── 02-sql/                # Exercícios e anotações de SQL (consultas, joins, agregações...)
-├── 03-python/             # Estudos de Python para análise de dados (pandas, numpy...)
-├── 04-estatistica/        # Conceitos estatísticos aplicados à análise de dados
-├── 05-visualizacao/       # Gráficos e visualização de dados (matplotlib, seaborn, Power BI...)
-├── 06-excel-planilhas/    # Exercícios e modelos em Excel/Google Sheets
-├── 07-projetos/           # Projetos práticos de ponta a ponta (análises completas)
+├── nivel-1-fundamentos/            # Lógica, conceitos básicos de dados, planejamento de estudos
+├── nivel-2-sql/                    # Exercícios e anotações de SQL (consultas, joins, agregações...)
+├── nivel-3-excel/                  # Exercícios e modelos em Excel/Google Sheets
+├── nivel-4-powerbi/                # Dashboards e modelagem em Power BI
+├── nivel-5-python/                 # Estudos de Python para análise de dados (pandas, numpy, matplotlib...)
+├── nivel-6-estatistica/            # Conceitos estatísticos aplicados à análise de dados
+├── nivel-7-projetos/               # Projetos práticos de ponta a ponta (análises completas)
+├── nivel-8-preparacao-profissional/ # Portfólio, currículo, entrevistas, preparação para vagas
 ├── datasets/
-│   ├── raw/                # Dados brutos, sem tratamento
-│   └── processed/          # Dados já tratados/limpos, prontos para análise
-├── notebooks/              # Jupyter notebooks de estudo e experimentação
-├── dashboards/              # Dashboards (Power BI, Looker Studio, Tableau, etc.)
-└── docs/                    # Anotações, referências e documentação de apoio
+│   ├── raw/                         # Dados brutos, sem tratamento
+│   └── processed/                   # Dados já tratados/limpos, prontos para análise
+├── notebooks/                       # Jupyter notebooks de estudo e experimentação
+├── dashboards/                       # Exports/imagens de dashboards (Power BI, Looker Studio...)
+└── docs/                             # Anotações, referências e documentação de apoio
 ```
 
 ## 🎯 Objetivo
